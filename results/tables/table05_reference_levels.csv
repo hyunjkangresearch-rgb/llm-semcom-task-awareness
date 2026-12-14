@@ -1,0 +1,4 @@
+﻿task,full_raw_clean,no_message
+ag_news,0.82,0.25
+sst2,0.908,0.522
+squad,0.6735,0.0834

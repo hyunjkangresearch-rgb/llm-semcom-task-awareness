@@ -1,0 +1,26 @@
+{
+  "model": "gpt-4o-mini",
+  "seed": 42,
+  "n_per_task": 500,
+  "budgets": [
+    3,
+    5,
+    10,
+    20,
+    50
+  ],
+  "snrs_db": [
+    0,
+    4,
+    8,
+    12,
+    20
+  ],
+  "strategies": [
+    "truncate",
+    "keyword",
+    "agnostic",
+    "task_aware"
+  ],
+  "workers": 8
+}

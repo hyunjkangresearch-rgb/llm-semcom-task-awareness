@@ -1,0 +1,13 @@
+﻿task,strategy,full_raw_clean,min_budget_90pct,min_budget_95pct,score_at_min_budget,score_at_max_budget
+ag_news,truncate,0.82,10.0,10.0,0.64,0.814
+ag_news,keyword,0.82,5.0,10.0,0.712,0.806
+ag_news,agnostic,0.82,5.0,10.0,0.716,0.81
+ag_news,task_aware,0.82,3.0,5.0,0.77,0.806
+sst2,truncate,0.908,20.0,50.0,0.374,0.908
+sst2,keyword,0.908,,,0.558,0.748
+sst2,agnostic,0.908,10.0,20.0,0.66,0.898
+sst2,task_aware,0.908,3.0,3.0,0.91,0.89
+squad,truncate,0.6735,,,0.0524,0.367
+squad,keyword,0.6735,,,0.1025,0.3167
+squad,agnostic,0.6735,,,0.0891,0.3452
+squad,task_aware,0.6735,20.0,50.0,0.2444,0.7423
