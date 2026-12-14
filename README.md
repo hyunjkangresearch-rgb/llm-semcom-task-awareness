@@ -103,6 +103,7 @@ Each notebook consists of a single cell.
 | 2 | `02_channel_check.ipynb` | None | `fig01`–`fig02`, `table02`–`table03` |
 | 3 | `03_run_experiment.ipynb` | Yes | `results/results_raw_n500.csv` |
 | 4 | `04_analysis.ipynb` | None | `fig03`–`fig07`, `table04`–`table09` |
+| 5 | `05_decision_transmission.ipynb` | None | `fig08`–`fig09`, `table10`–`table12` |
 
 ### Reproducing the analysis without API calls
 `results/results_raw_n500.csv` contains all per-sample outputs.
@@ -127,6 +128,8 @@ If the cache file is provided, `03` reproduces the reported results exactly with
 | `fig05_rq2_gain_heatmap` | RQ2: task-awareness gain by budget and Eb/N0 |
 | `fig06_rq3_score_vs_snr_b10` | RQ3: task performance vs. Eb/N0 (budget = 10) |
 | `fig07_efficiency_score_vs_bits` | Task performance vs. transmitted channel bits |
+| `fig08_decision_transmission_rate` | Share of messages carrying the task answer vs. budget |
+| `fig09_gain_by_decision_transmission` | Task-awareness gain split by answer inclusion |
 
 ### Tables (`results/tables/`, CSV)
 | File | Content |
@@ -140,6 +143,9 @@ If the cache file is provided, `03` reproduces the reported results exactly with
 | `table07_rq2_task_awareness_gain` | Paired gain with bootstrap 95% CI, Wilcoxon test, Holm correction |
 | `table08_rq3_regression` | Interaction regression (logit / OLS, cluster-robust SE by sample) |
 | `table09_semantic_efficiency` | Score per kilobit |
+| `table10_decision_transmission_rate` | Share of messages carrying the task answer by strategy and budget |
+| `table11_gain_by_decision_transmission` | Paired gain split by answer inclusion, with bootstrap 95% CI |
+| `table12_transmitter_vs_receiver_accuracy` | Transmitter-side decision accuracy vs. receiver accuracy |
 
 ---
 
